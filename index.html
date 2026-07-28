@@ -1,161 +1,504 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <title>Dr.Design || Sales Inquery</title>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/css/bootstrap.min.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.5.2/animate.min.css">
-        <link href="https://fonts.googleapis.com/css?family=Mukta+Mahee:300,700" rel="stylesheet">
-        <link rel="stylesheet" href="https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css" />
-        <link rel="stylesheet" href="css/style.css" />
-        <link rel="shortcut icon" href="/favicon.png"/>
-        <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr.Design — Your AI Designer</title>
+  <meta name="description" content="Dr.Design is your professional AI Designer. Websites, brands, daily social content, presentations and app UI — designed to a professional standard, refined in conversation, shipped as real code.">
+  <meta property="og:title" content="Dr.Design — Your AI Designer">
+  <meta property="og:description" content="Design anything, professionally. One AI design team for websites, brands, daily content and code.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Dr.Design",
+    "applicationCategory": "DesignApplication",
+    "description": "Professional AI Designer. Create websites, brands, daily content, presentations and app UI through natural conversation — typed or spoken — and ship real code.",
+    "offers": { "@type": "Offer", "price": "20", "priceCurrency": "USD" }
+  }
+  </script>
+</head>
+<body>
 
-    </head>
-    <body>
+  <!-- ======= NAV ======= -->
+  <header class="nav" id="nav">
+    <div class="nav-inner container">
+      <a class="logo" href="#top" aria-label="Dr.Design home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="6" fill="url(#lg)"/><path d="M9 7v10M9 7h3.5a5 5 0 0 1 0 10H9" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><defs><linearGradient id="lg" x1="2" y1="2" x2="22" y2="22"><stop stop-color="#4F7EFF"/><stop offset="1" stop-color="#7C5CFF"/></linearGradient></defs></svg>
+        </span>
+        <span class="logo-text">Dr.Design</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#how">How it works</a>
+        <a href="#demo">Live demo</a>
+        <a href="#features">Features</a>
+        <a href="#agents">AI agents</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="#pricing" class="btn btn-ghost">Sign in</a>
+        <a href="#demo" class="btn btn-primary btn-sm">Start designing</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
 
-        <section class="bg-alt hero p-0">
-            <div class="container-fluid">
-                <div class="row">
-                    <div class="col-sm-6 bg-faded text-center col-fixed">
-                        <div class="vMiddle">
-                          <h1 class="pt-4 h2">
-                              <span class="text-green">Dr.Design</span>
-                              <small>available for sale</small>
-                          </h1>
-                          <p class="mt-4">
-                              For instantly purchase. Please make an order.
-                          </p>
-                          <div class="pt-5">
-                              <label for="name">
-                              <a class="btn text-white bg-green btn-lg">Buy now for $99,999</a>
-                              </label>
-                          </div>
-                          <div class="row d-md-flex text-center justify-content-center text-primary action-icons">
-                              <div class="col-sm-4">
-                                  <p><em class="ion-ios-telephone-outline icon-md"></em></p>
-                                  <p class="lead"><a href="tel:+917417994131">+917417994131</a></p>
-                              </div>
-                              <div class="col-sm-4">
-                                  <p><em class="ion-ios-chatbubble-outline icon-md"></em></p>
-                                  <p class="lead"><a href="mailto:LukeDanielBTC@gmail.com">LukeDanielBTC@gmail.com</a></p>
-                              </div>
-                          </div>
-                      </div>
-                    </div>
-                    <div class="col-sm-6 offset-sm-6">
-                        <section class="bg-alt">
-                            <div class="container">
-                                <div class="row height-100">
-                                    <div class="col-sm-10 offset-sm-1 mt-2">
-                                        <form id="main-offer-form" action="contact.php" method="post">
-                                            <h2 class="text-primary">Interested in this domain?</h2>
-                                            <hr/>
-                                            <div class="form-group">
-                                                <input
-                                                  type="text"
-                                                  name="name"
-                                                  id="name"
-                                                  class="form-control"
-                                                  placeholder="Full Name*"
-                                                >
-                                            </div>
-                                            <div class="row">
-                                              <div class="col">
-                                                <div class="form-group">
-                                                    <input
-                                                      type="email"
-                                                      name="email"
-                                                      class="form-control"
-                                                      placeholder="Email Address*"
-                                                    >
-                                                </div>
-                                              </div>
-                                              <div class="col">
-                                                <div class="form-group">
-                                                    <input
-                                                      type="text"
-                                                      name="phone"
-                                                      class="form-control"
-                                                      placeholder="Phone Number*"
-                                                    >
-                                                </div>
-                                              </div>
-                                            </div>
-                                            <div class="form-group">
-                                                <input
-                                                  type="number"
-                                                  name="price"
-                                                  class="form-control"
-                                                  min="0"
-                                                  placeholder="Offer (Price in USD?)*">
-                                            </div>
-                                            <div class="form-group">
-                                                <textarea name="comments" class="form-control" placeholder="Message (optional)"></textarea>
-                                            </div>
-                                            <div class="form-group">
-                                              <div id="recaptcha" class="g-recaptcha" data-sitekey="6Lc_sf8aAAAAAFk3KIcYvqcIoo1HeCOZu4faK3DA" data-callback="onSubmit" data-size="invisible"></div>
-                                            </div>
+  <main id="top">
 
-                                            <button type="submit" class="btn text-white btn-lg bg-primary btn-block">Make an offer</button>
-                                        </form>
-                                    </div>
-                                </div>
-                            </div>
-                        </section>
-                    </div>
-                </div>
+  <!-- ======= HERO ======= -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="orb orb-blue"></div>
+      <div class="orb orb-purple"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="container hero-inner">
+      <div class="pill reveal">
+        <span class="pill-dot"></span> The AI Designer for professional work
+      </div>
+      <h1 class="hero-title reveal">
+        Your <span class="grad">AI Designer.</span><br>For everything.
+      </h1>
+      <p class="hero-sub reveal">
+        Dr.Design is a full AI design team in one product. Websites, brands, daily
+        social content, presentations, app UI — designed to a professional standard,
+        refined in conversation, and shipped as real code.
+      </p>
+      <div class="hero-cta reveal">
+        <a href="#demo" class="btn btn-primary btn-lg">Start designing — it's free</a>
+        <a href="#how" class="btn btn-ghost btn-lg">See how it works</a>
+      </div>
+      <p class="hero-note reveal">Free to try · No credit card · Type it or say it — your choice</p>
+
+      <!-- Prompt ticker -->
+      <div class="voice-ticker reveal" aria-hidden="true">
+        <div class="waveform" id="heroWave">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="ticker-text">"<span id="tickerText">Design a pitch deck for my startup</span><span class="cursor">|</span>"</div>
+      </div>
+
+      <!-- Hero mock window -->
+      <div class="hero-mock reveal">
+        <div class="mock-window">
+          <div class="mock-bar">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+            <span class="mock-title">drdesign.app — Untitled project</span>
+            <span class="mock-listening"><span class="pulse"></span> Designing…</span>
+          </div>
+          <div class="mock-body">
+            <div class="mock-canvas">
+              <div class="mc-hero">
+                <div class="mc-badge"></div>
+                <div class="mc-h1"></div>
+                <div class="mc-h1 short"></div>
+                <div class="mc-p"></div>
+                <div class="mc-btns"><i></i><i></i></div>
+              </div>
+              <div class="mc-cards"><i></i><i></i><i></i></div>
             </div>
-        </section>
-        <script src="js/jquery.min.js"></script>
-        <script src="js/jquery.validate.min.js"></script>
-        <script>
-          $( "#main-offer-form" ).validate({
-            errorClass: 'form-control-feedback',
-            errorElement: 'div',
-            highlight: function(element) {
-              $(element).parents(".form-group").addClass("has-danger");
-            },
-            unhighlight: function(element) {
-              $(element).parents(".form-group").removeClass("has-danger");
-            },
-            rules: {
-                name: 'required',
-                email: {
-                  required: true,
-                  email: true
-                },
-                phone: {
-                  required: true,
-                  minlength:10,
-                  maxlength:10
-                },
-                price: "required",
-                comments: {
-                  maxlength: 500
-                }
-              },
-              messages: {
-                name: 'Please enter your name.',
-                email: {
-                  required: 'You can not leave this empty.',
-                  email: 'Please enter a valid email address.'
-                },
-                phone: {
-                  required: 'You can not leave this empty.',
-                  matches: 'Please enter a valide phone number.',
-                  minlength: 'Phone number should be min 10 digits.',
-                  maxlength: 'Phone number should be max 10 digits.'
-                },
-                price: {
-                  price: 'Please enter offered price.'
-                },
-                comments: {
-                  maxlength: 'Message length must be less than 500 character.'
-                }
-              }
-          });
-        </script>
-    </body>
+            <div class="mock-chat">
+              <div class="chat-msg user">"Build a landing page for a coffee brand"</div>
+              <div class="chat-msg ai">Generated 4 sections with warm palette ✓</div>
+              <div class="chat-msg user">"Make the hero darker and add a CTA"</div>
+              <div class="chat-msg ai">Done. Contrast checked, AA compliant ✓</div>
+              <div class="chat-msg user">"Ship it"</div>
+              <div class="chat-msg ai">Deployed to production in 8s 🚀</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= SOCIAL PROOF ======= -->
+  <section class="proof">
+    <div class="container">
+      <p class="proof-label">Built for the people shipping tomorrow's products</p>
+      <div class="proof-row">
+        <span>Founders</span><span class="sep">·</span>
+        <span>Freelancers</span><span class="sep">·</span>
+        <span>Agencies</span><span class="sep">·</span>
+        <span>Marketers</span><span class="sep">·</span>
+        <span>Product teams</span><span class="sep">·</span>
+        <span>Students</span>
+      </div>
+      <div class="stats-row">
+        <div class="stat"><b data-count="90" data-suffix="%">0%</b><span>less design &amp; dev time</span></div>
+        <div class="stat"><b data-count="8" data-suffix="s">0s</b><span>from idea to deployed page</span></div>
+        <div class="stat"><b data-count="11" data-suffix="">0</b><span>specialized AI agents</span></div>
+        <div class="stat"><b data-count="1" data-prefix="$" data-suffix="/day">$0</b><span>to get started</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= HOW IT WORKS ======= -->
+  <section class="section" id="how">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How it works</span>
+        <h2>From brief to finished design<br>in four steps</h2>
+        <p>No panels. No plugins. No prompt engineering. Just describe what you need — type it or say it.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-num">01</div>
+          <h3>Brief it</h3>
+          <p>Describe what you need in plain language. "A landing page for a fitness app, dark and premium."</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">02</div>
+          <h3>It designs</h3>
+          <p>A team of specialized agents handles layout, color, type, UX and accessibility — to a professional standard, instantly.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">03</div>
+          <h3>Refine together</h3>
+          <p>"Move it left 20px." "Show three variations." "Match my brand." Iterate in conversation until it's exactly right.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">04</div>
+          <h3>Ship</h3>
+          <p>Export clean React &amp; Next.js code, or deploy to production with one command — SEO baked in.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= LIVE DEMO ======= -->
+  <section class="section section-alt" id="demo">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Try it now</span>
+        <h2>Tell your AI Designer what you need</h2>
+        <p>Type a command — or press the mic and just say it. This demo runs entirely in your browser: nothing is recorded, stored or sent anywhere.</p>
+      </div>
+
+      <div class="demo-wrap reveal">
+        <div class="demo-canvas-side">
+          <div class="demo-frame" id="demoFrame">
+            <div class="demo-card" id="demoCard">
+              <div class="demo-badge" id="demoBadge">NEW</div>
+              <h3 class="demo-title" id="demoTitle">Bloom Coffee Co.</h3>
+              <p class="demo-text" id="demoText">Small-batch roasts, delivered fresh to your door every week.</p>
+              <button class="demo-btn" id="demoBtn" type="button">Order now</button>
+            </div>
+          </div>
+        </div>
+        <div class="demo-control-side">
+          <div class="demo-log" id="demoLog" aria-live="polite">
+            <div class="log-entry ai">👋 Try: "make it dark", "make it premium", "bigger title", "round the corners", "change color to purple", "add shadow", "center it", "animate it", "undo", or "reset".</div>
+          </div>
+          <form class="demo-input-row" id="demoForm">
+            <button type="button" class="mic-btn" id="micBtn" aria-label="Speak a command">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1"/><line x1="12" y1="18" x2="12" y2="22"/></svg>
+            </button>
+            <input type="text" id="demoInput" placeholder='Type a command, e.g. "make it premium"' autocomplete="off" aria-label="Type a design command">
+            <button type="submit" class="btn btn-primary btn-sm">Run</button>
+          </form>
+          <div class="demo-chips">
+            <button class="chip" data-cmd="make it dark">Make it dark</button>
+            <button class="chip" data-cmd="make it premium">Make it premium</button>
+            <button class="chip" data-cmd="show me purple">Purple accent</button>
+            <button class="chip" data-cmd="bigger title">Bigger title</button>
+            <button class="chip" data-cmd="animate it">Animate it</button>
+            <button class="chip" data-cmd="undo">Undo</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= MODES ======= -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">One designer, every deliverable</span>
+        <h2>Design anything.<br>To a professional standard.</h2>
+        <p>Everything you'd normally split across five tools — or five contractors — from one AI Designer that knows your brand.</p>
+      </div>
+      <div class="modes-grid">
+        <div class="mode-card reveal">
+          <div class="mode-icon">🌐</div>
+          <h3>Website</h3>
+          <p>Full landing pages and multi-page sites with responsive layouts, generated to a professional standard and refined in conversation.</p>
+        </div>
+        <div class="mode-card reveal">
+          <div class="mode-icon">🎨</div>
+          <h3>Daily content</h3>
+          <p>Social posts, flyers, ads and campaign graphics — on-brand, sized for every platform, ready to publish every day.</p>
+        </div>
+        <div class="mode-card reveal">
+          <div class="mode-icon">✳️</div>
+          <h3>Branding</h3>
+          <p>Logos, color systems, type scales and complete brand kits with persistent design memory.</p>
+        </div>
+        <div class="mode-card reveal">
+          <div class="mode-icon">🎬</div>
+          <h3>Motion</h3>
+          <p>Animations, video ads and motion graphics. Say "animate this section" and watch it move.</p>
+        </div>
+        <div class="mode-card reveal">
+          <div class="mode-icon">📊</div>
+          <h3>Presentation</h3>
+          <p>Investor decks and pitch presentations that look designed, not templated.</p>
+        </div>
+        <div class="mode-card reveal">
+          <div class="mode-icon">📱</div>
+          <h3>App design</h3>
+          <p>Mobile and web app UI with real components, exported as production React code.</p>
+        </div>
+      </div>
+
+      <div class="feature-split reveal">
+        <div class="fs-text">
+          <span class="eyebrow">Design → Code → Live</span>
+          <h2>It doesn't stop at pixels.<br>It ships.</h2>
+          <ul class="check-list">
+            <li>Clean React / Next.js / Tailwind export</li>
+            <li>One-command deployment to production</li>
+            <li>SEO engine: metadata, Open Graph, schema.org, sitemaps</li>
+            <li>Accessibility checked on every change</li>
+            <li>Core Web Vitals optimized by default</li>
+          </ul>
+          <a href="#pricing" class="btn btn-primary">Ship your first project</a>
+        </div>
+        <div class="fs-visual">
+          <div class="code-window">
+            <div class="mock-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="mock-title">hero.tsx — exported by Dr.Design</span></div>
+            <pre><code><span class="c-key">export default function</span> <span class="c-fn">Hero</span>() {
+  <span class="c-key">return</span> (
+    &lt;<span class="c-tag">section</span> <span class="c-attr">className</span>=<span class="c-str">"hero"</span>&gt;
+      &lt;<span class="c-tag">h1</span>&gt;Your AI Designer.&lt;/<span class="c-tag">h1</span>&gt;
+      &lt;<span class="c-tag">CTA</span> <span class="c-attr">label</span>=<span class="c-str">"Start designing"</span> /&gt;
+    &lt;/<span class="c-tag">section</span>&gt;
+  );
+}</code></pre>
+            <div class="deploy-line"><span class="pulse g-pulse"></span> Deployed to production · 8.2s</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= AGENTS ======= -->
+  <section class="section section-alt" id="agents">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Built like a real design studio</span>
+        <h2>A full design team,<br>on call 24/7</h2>
+        <p>Your AI Designer isn't one model guessing — every brief is handled by specialized agents, each an expert in its craft, reviewed before it reaches you.</p>
+      </div>
+      <div class="agents-grid">
+        <div class="agent reveal"><b>Creative Director</b><span>Owns the vision &amp; taste</span></div>
+        <div class="agent reveal"><b>UI Designer</b><span>Layout &amp; components</span></div>
+        <div class="agent reveal"><b>UX Reviewer</b><span>Flows &amp; usability</span></div>
+        <div class="agent reveal"><b>Brand Guardian</b><span>Consistency everywhere</span></div>
+        <div class="agent reveal"><b>Color Agent</b><span>Palettes &amp; contrast</span></div>
+        <div class="agent reveal"><b>Typography Agent</b><span>Scale &amp; rhythm</span></div>
+        <div class="agent reveal"><b>Motion Agent</b><span>Animation &amp; life</span></div>
+        <div class="agent reveal"><b>Accessibility Agent</b><span>WCAG on every edit</span></div>
+        <div class="agent reveal"><b>Code Agent</b><span>Production React</span></div>
+        <div class="agent reveal"><b>SEO Agent</b><span>Rank from day one</span></div>
+        <div class="agent reveal"><b>Deploy Agent</b><span>Live in seconds</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= TESTIMONIALS ======= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Loved by early builders</span>
+        <h2>"I shipped in an afternoon what<br>used to take my agency two weeks."</h2>
+      </div>
+      <div class="testi-grid">
+        <figure class="testi reveal">
+          <blockquote>"I briefed it like I'd brief an agency, and what came back looked like an agency made it. My SaaS landing page was live the same afternoon."</blockquote>
+          <figcaption><b>Maya K.</b><span>Solo founder</span></figcaption>
+        </figure>
+        <figure class="testi reveal">
+          <blockquote>"My clients think I hired a design team. It's just me, talking to Dr.Design. My delivery time dropped from days to hours."</blockquote>
+          <figcaption><b>Danil R.</b><span>Freelance designer</span></figcaption>
+        </figure>
+        <figure class="testi reveal">
+          <blockquote>"The daily content mode is unreal. One conversation every morning and our socials are covered for the day — on brand, every time."</blockquote>
+          <figcaption><b>Aisha T.</b><span>Marketing lead</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= PRICING ======= -->
+  <section class="section section-alt" id="pricing">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Pricing</span>
+        <h2>Start for the price of a coffee</h2>
+        <p>Every plan includes the full AI Designer, all six creative modes, code export and deployment.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card reveal">
+          <h3>Day Pass</h3>
+          <div class="price"><b>$1</b><span>/day</span></div>
+          <p class="price-sub">Perfect for a one-off project or to try everything.</p>
+          <ul class="check-list">
+            <li>Full AI Designer access</li>
+            <li>All creative modes</li>
+            <li>Unlimited iterations for 24h</li>
+            <li>1 deployment</li>
+          </ul>
+          <a href="#contact" class="btn btn-ghost btn-block">Get a day pass</a>
+        </div>
+        <div class="price-card featured reveal">
+          <div class="badge-pop">Most popular</div>
+          <h3>Pro</h3>
+          <div class="price"><b>$20</b><span>/month</span></div>
+          <p class="price-sub">For freelancers and founders shipping every week.</p>
+          <ul class="check-list">
+            <li>Everything in Day Pass</li>
+            <li>Unlimited projects &amp; deploys</li>
+            <li>Brand kits &amp; design memory</li>
+            <li>React / Next.js code export</li>
+            <li>SEO engine included</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary btn-block">Start Pro</a>
+        </div>
+        <div class="price-card reveal">
+          <h3>Quarterly</h3>
+          <div class="price"><b>$50</b><span>/3 months</span></div>
+          <p class="price-sub">Save 17% — commit to a season of shipping.</p>
+          <ul class="check-list">
+            <li>Everything in Pro</li>
+            <li>Priority generation queue</li>
+            <li>Early access to Motion AI</li>
+          </ul>
+          <a href="#contact" class="btn btn-ghost btn-block">Go Quarterly</a>
+        </div>
+        <div class="price-card reveal">
+          <h3>Annual</h3>
+          <div class="price"><b>$200</b><span>/year</span></div>
+          <p class="price-sub">Two months free, plus everything we launch this year.</p>
+          <ul class="check-list">
+            <li>Everything in Quarterly</li>
+            <li>Team collaboration (beta)</li>
+            <li>API access (coming soon)</li>
+          </ul>
+          <a href="#contact" class="btn btn-ghost btn-block">Go Annual</a>
+        </div>
+      </div>
+      <p class="enterprise-line">Need enterprise governance, SSO or custom models? <a href="#contact">Talk to us →</a></p>
+    </div>
+  </section>
+
+  <!-- ======= FAQ ======= -->
+  <section class="section" id="faq">
+    <div class="container container-narrow">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>Questions, answered</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item reveal">
+          <summary>Is this good enough for professional client work?</summary>
+          <p>That's exactly what it's built for. Every output is checked for hierarchy, contrast, accessibility and brand consistency before you see it — and you can iterate until it matches your standard. Agencies and freelancers deliver Dr.Design work to paying clients today.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>What can I actually create?</summary>
+          <p>Websites, landing pages, daily social content, flyers, posters, logos, full brand kits, presentations, motion graphics and app UI — all from one workspace, all exportable in production-ready formats.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>How do I give it instructions?</summary>
+          <p>However you like. Type a brief, paste a doc, or press the mic and say it out loud — voice and text are the same conversation with the same results.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>Do I own the designs and code?</summary>
+          <p>Yes. Everything you create is yours — including the exported React/Next.js code. No lock-in, no watermarks on paid plans.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>How is this different from Figma AI, Canva or v0?</summary>
+          <p>Those are tools with AI features bolted on — you still do the designing. Dr.Design is the designer: it owns the whole journey from brief → design → iterate → code → deploy → SEO, and holds every output to a professional bar along the way.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>What AI models power it?</summary>
+          <p>A routing layer picks the best model per task — frontier LLMs for reasoning and code, dedicated image models for visuals, and streaming speech models for voice. No single-provider lock-in.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>Is my data used to train models?</summary>
+          <p>No. Your projects, brand assets and conversations stay yours and are never used to train third-party models.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FINAL CTA ======= -->
+  <section class="final-cta" id="contact">
+    <div class="container">
+      <div class="cta-card reveal">
+        <h2>Hire your <span class="grad">AI Designer</span> today.</h2>
+        <p>Join the waitlist and be first to get a full design team for the price of a coffee.</p>
+        <form class="waitlist-form" id="waitlistForm">
+          <input type="email" id="waitlistEmail" placeholder="you@company.com" required aria-label="Email address">
+          <button type="submit" class="btn btn-primary">Join the waitlist</button>
+        </form>
+        <p class="cta-note" id="waitlistNote">Early members get founder pricing, forever.</p>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="logo" href="#top">
+          <span class="logo-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="6" fill="url(#lg2)"/><path d="M9 7v10M9 7h3.5a5 5 0 0 1 0 10H9" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><defs><linearGradient id="lg2" x1="2" y1="2" x2="22" y2="22"><stop stop-color="#4F7EFF"/><stop offset="1" stop-color="#7C5CFF"/></linearGradient></defs></svg>
+          </span>
+          <span class="logo-text">Dr.Design</span>
+        </a>
+        <p>Your AI Designer, for everything.<br>Professional design, on demand.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <b>Product</b>
+          <a href="#how">How it works</a>
+          <a href="#demo">Live demo</a>
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+        </div>
+        <div>
+          <b>Company</b>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+          <a href="#">Careers</a>
+        </div>
+        <div>
+          <b>Roadmap</b>
+          <a href="#">Motion AI</a>
+          <a href="#">Team collaboration</a>
+          <a href="#">API &amp; MCP</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Dr.Design. All rights reserved.</span>
+      <span>Designed by Dr.Design, obviously.</span>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
 </html>
